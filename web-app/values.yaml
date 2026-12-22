@@ -1,0 +1,15 @@
+
+replicaCount: 1
+
+image:
+  repository: nginx
+  tag: alpine
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 80
+
+app:
+  title: "Practica DevOps - Alan Taveras"
+  message: "Aplicacion desplegada con Kubernetes y Helm"
